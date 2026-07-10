@@ -398,5 +398,5 @@ Kola: 4648 | seed=39 | 7/39 | grupa13
 
 === pravilo → next (grupa 13) ===
 rule: {'last_draw': [3, 7, 12, 13, 18, 24, 29], 'target_sum': 138.26, 'n_normal_neighbors': 100, 'last_anomaly': 0.5618, 'n_anomalies': 465}
-next: [9, 10, 15, 19, 24, 34, 35]
+next: [9, x, 15, y, 24, z, 35]
 """
